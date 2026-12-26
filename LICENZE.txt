@@ -1,0 +1,3 @@
+Componenti di terze parti inclusi in MyAmbu
+pdf-lib 1.17 (MIT), @pdf-lib/fontkit 1.1 (MIT), pdf.js 4 (Apache 2.0)
+Caratteri Gelasio e Inter (SIL Open Font License 1.1)
